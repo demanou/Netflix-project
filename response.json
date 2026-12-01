@@ -1,0 +1,1 @@
+{"statusCode": 200, "headers": {"Content-Type": "application/json"}, "body": "{\"message\": \"Glue Job Started\", \"jobName\": \"HelloWorld\", \"jobRunId\": \"jr_2083052804c90e9f60462adcdbf28f9c23216d1588ba57afb5d3a08e12851ae4\"}"}
